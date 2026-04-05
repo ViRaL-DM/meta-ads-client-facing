@@ -1,1 +1,153 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Meta Ads API Integration — Client Brief</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><style>:root{--bg:#08111f;--bg2:#10203a;--panel:rgba(10,18,35,.78);--panel2:rgba(18,30,58,.82);--text:#eef4ff;--muted:#b9c7e6;--line:rgba(255,255,255,.12);--accent:#72a7ff;--accent2:#79f0d3;--shadow:0 24px 60px rgba(0,0,0,.32)}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:radial-gradient(1200px 600px at 10% 0%, rgba(114,167,255,.18), transparent 55%),radial-gradient(900px 480px at 90% 0%, rgba(121,240,211,.12), transparent 50%),linear-gradient(180deg,var(--bg),var(--bg2));}.wrap{max-width:1180px;margin:0 auto;padding:42px 22px 70px}.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}.card{background:var(--panel);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.heroMain{padding:34px}.eyebrow{margin:0 0 12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#a9c8ff;font-weight:700}.hero h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(2.2rem,5vw,4.3rem);line-height:1.02;margin:0 0 14px}.sub{font-size:1.08rem;line-height:1.65;color:var(--muted);max-width:60ch}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:14px;text-decoration:none;font-weight:700;border:1px solid var(--line)}.btnPrimary{background:linear-gradient(135deg,var(--accent),#8d8cff);color:white;border:none}.btnSecondary{background:rgba(255,255,255,.04);color:var(--text)}.heroSide{padding:28px;background:var(--panel2)} .heroSide h3,.section h2,.card h3{margin:0 0 12px;font-family:"Space Grotesk",sans-serif}.muted{color:var(--muted)} .clean{padding-left:18px;margin:0}.clean li{margin:0 0 10px;color:var(--muted)}.section{margin-top:24px}.grid2,.grid3{display:grid;gap:18px}.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr)} .sectionCard{padding:24px}.media{display:grid;grid-template-columns:1.08fr .92fr;gap:18px}.image{width:100%;display:block;border-radius:18px;background:#fff}.stack{display:grid;gap:18px}.downloadGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.downloadGrid .btn{font-size:.95rem}.videoPlayer,.audioPlayer{width:100%;margin-top:14px;border-radius:14px;background:#000}.pillRow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.pill{padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:#d3def8;background:rgba(255,255,255,.04);font-size:.9rem}.footer{margin-top:26px;color:#95a8d5;font-size:.88rem}@media (max-width:980px){.hero,.media,.grid2,.grid3{grid-template-columns:1fr}.downloadGrid{grid-template-columns:1fr}}</style></head><body><div class="wrap"><section class="hero"><div class="card heroMain"><p class="eyebrow">Client-facing deliverable</p><h1>Meta Ads API Integration</h1><p class="sub">A polished delivery surface for the NotebookLM package. This version leads with clarity and presentation: what an AI agent needs to operate safely against the Meta Marketing API, what matters in production, and which assets are ready for review.</p><div class="cta"><a class="btn btnPrimary" href="https://docs.google.com/document/d/1ZBiRe71nGFTOYDvtkOohLEmRBnQYopIcWPW6HdCeQXQ/view" target="_blank" rel="noopener">Read the full report</a><a class="btn btnSecondary" href="assets/downloads/meta-api-engineering-blueprint.pdf" download>Download slide deck PDF</a><a class="btn btnSecondary" href="https://notebooklm.google.com/notebook/c026b8a6-eb35-46a4-83c1-6882f2d2cad5" target="_blank" rel="noopener">Source notebook</a></div><div class="pillRow"><span class="pill">Report-first delivery</span><span class="pill">Bundled infographic</span><span class="pill">Audio + video companion assets</span><span class="pill">Portable downloads included</span></div></div><aside class="card heroSide"><h3>Executive summary</h3><ul class="clean"><li>The safest production pattern centers on system users, scoped tokens, and explicit permission boundaries.</li><li>Development and production access levels behave very differently; production requires App Review and Business Verification.</li><li>Rate limits are not just technical limits — repeated user errors actively reduce available quota.</li><li>Autonomous agent actions need policy, auditability, and runtime containment from day one.</li></ul></aside></section><section class="section media"><article class="card sectionCard"><h2>Visual summary</h2><p class="muted">The infographic is the fastest way to orient a client before they open the report or deck.</p><img class="image" src="assets/media/meta-ads-infographic.png" alt="Meta Ads API Integration infographic" /></article><div class="stack"><article class="card sectionCard"><h3>What this package covers</h3><ul class="clean"><li>Meta app setup, app roles, and access levels</li><li>System user identity model and token strategy</li><li>Python SDK implementation patterns for multi-tenant safety</li><li>Rate limiting, throttling, and error-code response strategy</li><li>Zero-trust controls for autonomous agent execution</li><li>Practical rollout path from prototype to production</li></ul></article><article class="card sectionCard"><h3>Portable downloads</h3><p class="muted">Everything below is bundled into this hosted package, so the recipient is not dependent on a local machine or notebook-only access.</p><div class="downloadGrid"><a class="btn btnSecondary" href="assets/downloads/meta-api-engineering-blueprint.pdf" download>Slide deck PDF</a><a class="btn btnSecondary" href="assets/downloads/meta-api-engineering-blueprint.pptx" download>Slide deck PPTX</a><a class="btn btnSecondary" href="assets/audio/meta-ads-audio.m4a" download>Audio overview</a><a class="btn btnSecondary" href="assets/video/meta-ads-video.mp4" download>Video overview</a><a class="btn btnSecondary" href="assets/downloads/meta-ads-data-table.csv" download>Data table CSV</a><a class="btn btnSecondary" href="assets/downloads/meta-ads-mind-map.json" download>Mind map JSON</a></div></article></div></section><section class="section grid2"><article class="card sectionCard"><h3>Audio companion</h3><p class="muted">Useful when someone wants the high-level implementation path in a quick listenable format.</p><audio controls preload="none" class="audioPlayer"><source src="assets/audio/meta-ads-audio.m4a" type="audio/mp4" /></audio></article><article class="card sectionCard"><h3>Video companion</h3><p class="muted">A compact visual walkthrough of the integration path and production-readiness themes.</p><video controls preload="metadata" class="videoPlayer"><source src="assets/video/meta-ads-video.mp4" type="video/mp4" /></video></article></section><section class="section grid3"><article class="card sectionCard"><h3>Primary asset</h3><p class="muted"><strong>Report</strong> is still the strongest reference asset and the cleanest low-friction reading surface.</p></article><article class="card sectionCard"><h3>Presentation layer</h3><p class="muted"><strong>Slide deck</strong> is the cleanest structured presentation asset for meetings and handoff.</p></article><article class="card sectionCard"><h3>Support assets</h3><p class="muted"><strong>Infographic, audio, video, data table, and mind map</strong> are now packaged and portable.</p></article></section><div class="footer">Hosted package built from the finalized Meta Ads NotebookLM export set on 2026-04-05.</div></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meta Ads API Integration — Client Deliverable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{--bg:#08111f;--bg2:#11213d;--panel:rgba(10,18,35,.82);--panelSoft:rgba(15,28,52,.75);--text:#eef4ff;--muted:#b9c7e6;--line:rgba(255,255,255,.12);--accent:#72a7ff;--accent2:#79f0d3;--shadow:0 24px 60px rgba(0,0,0,.30)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:radial-gradient(1200px 600px at 10% 0%, rgba(114,167,255,.18), transparent 55%),radial-gradient(900px 480px at 90% 0%, rgba(121,240,211,.12), transparent 50%),linear-gradient(180deg,var(--bg),var(--bg2));}
+    .wrap{max-width:1200px;margin:0 auto;padding:42px 22px 84px}.card{background:var(--panel);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}.heroMain,.heroSide,.sectionCard{padding:30px}.eyebrow{margin:0 0 12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#a9c8ff;font-weight:700}.hero h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.02;margin:0 0 16px}.sub{font-size:1.08rem;line-height:1.7;color:var(--muted);max-width:62ch}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:14px;text-decoration:none;font-weight:700;border:1px solid var(--line);cursor:pointer}.btnPrimary{background:linear-gradient(135deg,var(--accent),#8d8cff);color:white;border:none}.btnSecondary{background:rgba(255,255,255,.04);color:var(--text)}
+    .heroSide{background:var(--panelSoft)} .heroSide h3,.section h2,.section h3{margin:0 0 12px;font-family:"Space Grotesk",sans-serif} .muted{color:var(--muted)} .clean{padding-left:18px;margin:0}.clean li{margin:0 0 10px;color:var(--muted);line-height:1.6}
+    .section{margin-top:24px}.grid2,.grid3{display:grid;gap:18px}.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr)}
+    .imageFrame{position:relative;border-radius:18px;overflow:hidden;background:#fff}.imageFrame img{display:block;width:100%;height:auto}.imageActions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .pdfWrap{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;height:760px}.pdfWrap iframe{width:100%;height:100%;border:0;background:white}
+    .mediaGrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.audioPlayer,.videoPlayer{width:100%;margin-top:12px;border-radius:14px;background:#000}
+    .downloads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}.downloads .btn{min-height:56px;text-align:center}
+    .kicker{display:inline-block;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);color:#d5e1fb;font-size:.9rem;font-weight:600;margin:8px 10px 0 0}
+    .footer{margin-top:26px;color:#97abd7;font-size:.9rem}
+    .modal{position:fixed;inset:0;background:rgba(3,8,18,.84);display:none;align-items:center;justify-content:center;padding:28px;z-index:9999}.modal.open{display:flex}.modalInner{max-width:min(96vw,1400px);max-height:92vh;position:relative}.modalInner img{display:block;max-width:100%;max-height:92vh;border-radius:18px;background:white;box-shadow:0 18px 50px rgba(0,0,0,.4)}.closeBtn{position:absolute;top:-14px;right:-14px;width:44px;height:44px;border-radius:999px;border:none;background:white;color:#111;font-size:24px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+    @media (max-width:1000px){.hero,.grid2,.grid3,.mediaGrid,.downloads{grid-template-columns:1fr}.pdfWrap{height:560px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="card heroMain">
+        <p class="eyebrow">Client-facing deliverable</p>
+        <h1>Meta Ads API Integration</h1>
+        <p class="sub">A polished delivery surface for the NotebookLM package, focused on the strongest client-ready assets: a readable visual summary, an inline slide deck preview, and optional audio/video companions. Supporting downloads remain available below without cluttering the main presentation.</p>
+        <div class="cta">
+          <a class="btn btnPrimary" href="https://docs.google.com/document/d/1ZBiRe71nGFTOYDvtkOohLEmRBnQYopIcWPW6HdCeQXQ/view" target="_blank" rel="noopener">Read full report</a>
+          <a class="btn btnSecondary" href="#slide-deck">View slide deck</a>
+          <a class="btn btnSecondary" href="https://notebooklm.google.com/notebook/c026b8a6-eb35-46a4-83c1-6882f2d2cad5" target="_blank" rel="noopener">Source notebook</a>
+        </div>
+        <div>
+          <span class="kicker">Single client-facing format</span>
+          <span class="kicker">Inline PDF viewer</span>
+          <span class="kicker">Expandable infographic</span>
+          <span class="kicker">Downloads moved to bottom</span>
+        </div>
+      </div>
+      <aside class="card heroSide">
+        <h3>Executive summary</h3>
+        <ul class="clean">
+          <li>The most reliable production pattern centers on system users, scoped tokens, and explicit permission boundaries.</li>
+          <li>Production readiness depends on App Review, Business Verification, and rate-limit-aware implementation.</li>
+          <li>Autonomous agent actions need auditability, policy controls, and runtime containment from the start.</li>
+          <li>This package emphasizes the highest-value presentation assets and keeps support files secondary.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="section grid2">
+      <article class="card sectionCard">
+        <h2>Visual summary</h2>
+        <p class="muted">The infographic is the fastest orientation asset. Click to expand it for readable full-size viewing.</p>
+        <div class="imageFrame">
+          <img id="infographic" src="assets/media/meta-ads-infographic.png" alt="Meta Ads API Integration infographic" />
+        </div>
+        <div class="imageActions">
+          <button class="btn btnSecondary" id="expandImage">Expand infographic</button>
+          <a class="btn btnSecondary" href="assets/media/meta-ads-infographic.png" download>Download infographic</a>
+        </div>
+      </article>
+      <article class="card sectionCard" id="slide-deck">
+        <h2>Slide deck preview</h2>
+        <p class="muted">The PDF deck is embedded inline for fast review. PPTX remains available as a download below.</p>
+        <div class="pdfWrap">
+          <iframe src="assets/downloads/meta-api-engineering-blueprint.pdf#view=FitH" title="Meta Ads API Integration slide deck PDF"></iframe>
+        </div>
+        <div class="imageActions">
+          <a class="btn btnSecondary" href="assets/downloads/meta-api-engineering-blueprint.pdf" target="_blank" rel="noopener">Open PDF full screen</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section mediaGrid">
+      <article class="card sectionCard">
+        <h3>Audio companion</h3>
+        <p class="muted">Useful for a quick listenable walkthrough of the implementation path.</p>
+        <audio controls preload="none" class="audioPlayer">
+          <source src="assets/audio/meta-ads-audio.m4a" type="audio/mp4" />
+        </audio>
+      </article>
+      <article class="card sectionCard">
+        <h3>Video companion</h3>
+        <p class="muted">A compact visual walkthrough that complements the report and slide deck.</p>
+        <video controls preload="metadata" class="videoPlayer">
+          <source src="assets/video/meta-ads-video.mp4" type="video/mp4" />
+        </video>
+      </article>
+    </section>
+
+    <section class="section grid3">
+      <article class="card sectionCard">
+        <h3>Primary reading surface</h3>
+        <p class="muted"><strong>The full report</strong> remains the strongest substance/reference asset for a complete read.</p>
+      </article>
+      <article class="card sectionCard">
+        <h3>Primary presentation surface</h3>
+        <p class="muted"><strong>The slide deck PDF</strong> is the best client-facing presentation asset for fast review and meetings.</p>
+      </article>
+      <article class="card sectionCard">
+        <h3>Secondary media</h3>
+        <p class="muted"><strong>Audio and video</strong> are useful companion formats, but no longer compete with the main narrative structure.</p>
+      </article>
+    </section>
+
+    <section class="section card sectionCard">
+      <h2>Downloads</h2>
+      <p class="muted">Supporting files are available here without crowding the main presentation. Items like the mind map and structured exports stay accessible but are intentionally de-emphasized.</p>
+      <div class="downloads">
+        <a class="btn btnSecondary" href="assets/downloads/meta-api-engineering-blueprint.pdf" download>Download slide deck PDF</a>
+        <a class="btn btnSecondary" href="assets/downloads/meta-api-engineering-blueprint.pptx" download>Download slide deck PPTX</a>
+        <a class="btn btnSecondary" href="assets/audio/meta-ads-audio.m4a" download>Download audio</a>
+        <a class="btn btnSecondary" href="assets/video/meta-ads-video.mp4" download>Download video</a>
+        <a class="btn btnSecondary" href="assets/media/meta-ads-infographic.png" download>Download infographic</a>
+        <a class="btn btnSecondary" href="assets/downloads/meta-ads-data-table.csv" download>Download data table CSV</a>
+        <a class="btn btnSecondary" href="assets/downloads/meta-ads-mind-map.json" download>Download mind map JSON</a>
+        <a class="btn btnSecondary" href="assets/downloads/meta-ads-report.md" download>Download report markdown</a>
+        <a class="btn btnSecondary" href="https://docs.google.com/document/d/1ZBiRe71nGFTOYDvtkOohLEmRBnQYopIcWPW6HdCeQXQ/view" target="_blank" rel="noopener">Open public report</a>
+      </div>
+    </section>
+
+    <div class="footer">Canonical client-facing delivery template updated on 2026-04-05 from the finalized Meta Ads NotebookLM export set.</div>
+  </div>
+
+  <div class="modal" id="imageModal" aria-hidden="true">
+    <div class="modalInner">
+      <button class="closeBtn" id="closeModal" aria-label="Close expanded infographic">×</button>
+      <img src="assets/media/meta-ads-infographic.png" alt="Expanded Meta Ads infographic" />
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('imageModal');
+    const expandBtn = document.getElementById('expandImage');
+    const closeBtn = document.getElementById('closeModal');
+    const infographic = document.getElementById('infographic');
+    function openModal(){ modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); }
+    function closeModal(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }
+    expandBtn.addEventListener('click', openModal);
+    infographic.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if(e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if(e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
