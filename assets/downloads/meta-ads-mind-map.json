@@ -1,0 +1,173 @@
+{
+  "name": "Access Tokens for Meta Technologies",
+  "children": [
+    {
+      "name": "Token Types",
+      "children": [
+        {
+          "name": "User Access Token",
+          "children": [
+            {
+              "name": "Short-lived (1-2 hours)"
+            },
+            {
+              "name": "Long-lived (60 days)"
+            },
+            {
+              "name": "Marketing API (Never expires)"
+            }
+          ]
+        },
+        {
+          "name": "App Access Token",
+          "children": [
+            {
+              "name": "Modify app settings"
+            },
+            {
+              "name": "Server-to-server calls only"
+            }
+          ]
+        },
+        {
+          "name": "Page Access Token",
+          "children": [
+            {
+              "name": "Manage Facebook Pages"
+            },
+            {
+              "name": "Requires user token first"
+            }
+          ]
+        },
+        {
+          "name": "Client Token",
+          "children": [
+            {
+              "name": "Embed in native/desktop apps"
+            },
+            {
+              "name": "Non-secret identifier"
+            }
+          ]
+        },
+        {
+          "name": "System User Access Token",
+          "children": [
+            {
+              "name": "Automated programmatic actions"
+            },
+            {
+              "name": "Permanent (No expiry)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Authorization & Permissions",
+      "children": [
+        {
+          "name": "Core Permissions",
+          "children": [
+            {
+              "name": "ads_management"
+            },
+            {
+              "name": "ads_read"
+            },
+            {
+              "name": "business_management"
+            }
+          ]
+        },
+        {
+          "name": "Access Levels",
+          "children": [
+            {
+              "name": "Standard Access (Development)"
+            },
+            {
+              "name": "Advanced Access (Production)"
+            }
+          ]
+        },
+        {
+          "name": "Verification Requirements",
+          "children": [
+            {
+              "name": "App Review"
+            },
+            {
+              "name": "Business Verification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Implementation Tools",
+      "children": [
+        {
+          "name": "Developer Tools",
+          "children": [
+            {
+              "name": "Graph API Explorer"
+            },
+            {
+              "name": "Access Token Debugger"
+            }
+          ]
+        },
+        {
+          "name": "SDKs",
+          "children": [
+            {
+              "name": "Business SDK for Python"
+            },
+            {
+              "name": "iOS/Android SDKs"
+            },
+            {
+              "name": "JavaScript SDK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rate Limiting",
+      "children": [
+        {
+          "name": "Ad Account Level Limits"
+        },
+        {
+          "name": "Business Use Case (BUC) Limits"
+        },
+        {
+          "name": "Mutation QPS Limits (100 QPS)"
+        },
+        {
+          "name": "App-Level Limits"
+        }
+      ]
+    },
+    {
+      "name": "Best Practices",
+      "children": [
+        {
+          "name": "Use HTTPS transmission"
+        },
+        {
+          "name": "Secure server-side storage"
+        },
+        {
+          "name": "Limit token scope"
+        },
+        {
+          "name": "Handle expiration/revocation"
+        }
+      ]
+    }
+  ]
+}
